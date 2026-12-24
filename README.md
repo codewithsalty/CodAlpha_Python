@@ -2,16 +2,18 @@
 
 Two terminal programs from my CodAlpha Python internship.
 
-<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""/></p>
+<br/>
 
-## The tasks
+<h3><img src="assets/readme/s-tasks.svg" width="100%" alt="The tasks"/></h3>
 
 | Task | File | What it does |
 |---|---|---|
 | **Afra** | [`Afra ChatBot.py`](Afra%20ChatBot.py) | A rule-based chatbot built on NLTK chat patterns |
 | **Hangman** | [`GUESS GAME PYTHON.py`](GUESS%20GAME%20PYTHON.py) | Guess the word before six wrong letters |
 
-## Run it
+<br/>
+
+<h3><img src="assets/readme/s-run.svg" width="100%" alt="Run it"/></h3>
 
 ```bash
 git clone https://github.com/codewithsalty/CodAlpha_Python.git
@@ -22,6 +24,10 @@ python "GUESS GAME PYTHON.py"
 ```
 
 Type `quit` to leave the chat.
+
+<br/>
+
+<h3><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></h3>
 
 <p align="center"><img src="assets/readme/stack.svg" width="100%" alt="Python and NLTK"/></p>
 
