@@ -1,10 +1,10 @@
-<p align="center"><img src="assets/readme/hero.svg" width="100%" alt="CodAlpha Python internship tasks"/></p>
+<p align="center"><a href="https://github.com/codewithsalty/CodAlpha_Python"><img src="assets/readme/hero.svg" width="100%" alt="CodAlpha Python internship tasks"/></a></p>
 
 Two terminal programs from my CodAlpha Python internship.
 
 <br/>
 
-<h3><img src="assets/readme/s-tasks.svg" width="100%" alt="The tasks"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-tasks.svg" width="100%" alt="The tasks"/></a></h3>
 
 | Task | File | What it does |
 |---|---|---|
@@ -13,7 +13,7 @@ Two terminal programs from my CodAlpha Python internship.
 
 <br/>
 
-<h3><img src="assets/readme/s-run.svg" width="100%" alt="Run it"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-run.svg" width="100%" alt="Run it"/></a></h3>
 
 ```bash
 git clone https://github.com/codewithsalty/CodAlpha_Python.git
@@ -27,13 +27,13 @@ Type `quit` to leave the chat.
 
 <br/>
 
-<h3><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></a></h3>
 
-<p align="center"><img src="assets/readme/stack.svg" width="100%" alt="Python and NLTK"/></p>
+<p align="center"><a href="#readme"><img src="assets/readme/stack.svg" width="100%" alt="Python and NLTK"/></a></p>
 
 <br/>
 
-<p align="center"><img src="assets/readme/footer.svg" width="100%" alt="Built by Salman Khan"/></p>
+<p align="center"><a href="https://github.com/codewithsalty"><img src="assets/readme/footer.svg" width="100%" alt="Built by Salman Khan"/></a></p>
 
 <p align="center">
   <a href="https://github.com/codewithsalty">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/s4lmankhan">LinkedIn</a> &nbsp;·&nbsp; <a href="https://salman-khan.dev">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:codewithsalty@gmail.com">Email</a>
